@@ -61,3 +61,17 @@ root@jalen:~$ _
 <img src="https://img.shields.io/badge/CIS_Controls-000000?style=for-the-badge&logoColor=00FF41" />
 
 </div>
+<br>
+<hr>
+
+<h2 align="center">[ ACTIVE OPERATIONS ]</h2>
+
+<div align="center">
+
+<h3>SECURITY ENGINEERING PROJECT</h3>
+
+<img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-00FF41?style=for-the-badge" />
+
+</div>
+
+<hr>
